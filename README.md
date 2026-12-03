@@ -4,7 +4,7 @@ Taller de Desarrollo Frontend & Backend for Frontend (BFF)
 
 ## Integrante
 
-- [Nombre completo], Rol USM: [tu rol], Correo: [tu correo institucional]
+- Paola Vásquez Moreno
 
 ## Descripción
 
