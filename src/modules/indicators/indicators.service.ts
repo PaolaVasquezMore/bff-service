@@ -18,7 +18,7 @@ export class IndicatorsService {
     try {
       // 1. Pedimos los datos a mindicador (máximo 5 segundos de espera)
       const { data } = await firstValueFrom(
-        this.http.get<IndAPIresponse>(this.URL_API, { timeout: 5000 }),
+        this.http.get<IndAPIresponse>(this.URL_API, { timeout: 15000  }),
       );
 
       // 2. Si salió bien, transformamos con el mapper y respondemos
