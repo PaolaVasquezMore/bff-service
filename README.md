@@ -80,4 +80,4 @@ El BFF acepta peticiones desde `http://localhost:5173` (frontend con Vite).
 
 ## Frontend
 
-Repositorio del frontend: [pega aquí el enlace cuando lo subas]
+Repositorio del frontend: https://github.com/PaolaVasquezMore/frontend-client.
