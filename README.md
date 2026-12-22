@@ -1,10 +1,6 @@
 # BFF Service – Indicadores Económicos de Chile
 
-Taller de Desarrollo Frontend & Backend for Frontend (BFF)
 
-## Integrante
-
-Paola Vasquez Moreno, Rol USM: 202073119-5, Correo: paola.vasquez@usm.cl
 
 ## Descripción
 
